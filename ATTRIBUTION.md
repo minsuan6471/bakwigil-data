@@ -6,3 +6,4 @@
 - 고도: Copernicus DEM GLO-30 (© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA)
 - 한국도로교통공단 자전거 교통사고 다발지역 (공공데이터포털) — 코스에서 그 구역을 피하는 데 사용
 - 보호지역 경계: UNEP-WCMC and IUCN, Protected Planet: The World Database on Protected Areas (WDPA), Cambridge, UK: UNEP-WCMC and IUCN, www.protectedplanet.net — 코스에서 국립·도립·군립공원 구역을 피하는 데만 사용했으며, 경계 자료 자체는 이 저장소에 포함하지 않습니다.
+- 행정동 경계: 통계청 SGIS(공공누리 제1유형, https://sgis.kostat.go.kr), 가공 vuski/admdongkor(https://github.com/vuski/admdongkor, CC BY 4.0) — 출발지 읍면동 이름에만 사용했으며, 경계 자료 자체는 이 저장소에 포함하지 않습니다.
