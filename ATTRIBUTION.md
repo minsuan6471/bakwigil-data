@@ -7,3 +7,4 @@
 - 한국도로교통공단 자전거 교통사고 다발지역 (공공데이터포털) — 코스에서 그 구역을 피하는 데 사용
 - 보호지역 경계: UNEP-WCMC and IUCN, Protected Planet: The World Database on Protected Areas (WDPA), Cambridge, UK: UNEP-WCMC and IUCN, www.protectedplanet.net — 코스에서 국립·도립·군립공원 구역을 피하는 데만 사용했으며, 경계 자료 자체는 이 저장소에 포함하지 않습니다.
 - 행정동 경계: 통계청 SGIS(공공누리 제1유형, https://sgis.kostat.go.kr), 가공 vuski/admdongkor(https://github.com/vuski/admdongkor, CC BY 4.0) — 출발지 읍면동 이름에만 사용했으며, 경계 자료 자체는 이 저장소에 포함하지 않습니다.
+- 국토교통부 표준노드링크(공공데이터포털 15025526, 2026-11-11 판) — 지방도의 차로 수·제한속도를 확인해 코스에 넣을 수 있는 길을 고르는 데만 사용했으며, 노드·링크 자료 자체는 이 저장소에 포함하지 않습니다.
